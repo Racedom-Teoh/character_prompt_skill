@@ -3,3 +3,5 @@ __pycache__/
 *.png
 *.jpg
 *.mp4
+!examples/**/*.png
+!examples/**/*.mp4

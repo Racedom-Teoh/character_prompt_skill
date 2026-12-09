@@ -14,6 +14,34 @@
 
 ---
 
+## 範例
+
+### 範例一：圖書館女孩（3 秒）
+
+> 情景：圖書館裡戴眼鏡的女孩坐著看書，把靠鏡頭那一側的頭髮撥到耳後，然後繼續看書。
+
+| 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
+|---|---|
+| ![首幀](examples/01_library_girl/first_frame.png) | ![影片預覽](examples/01_library_girl/preview.gif) |
+
+- 圖片提示詞：[image_prompt.txt](examples/01_library_girl/image_prompt.txt)
+- 影片提示詞：[video_prompt.txt](examples/01_library_girl/video_prompt.txt)
+- 原始影片（有聲音）：[video.mp4](examples/01_library_girl/video.mp4)
+
+### 範例二：直播主擦鏡頭（5 秒）
+
+> 情景：在自家房間直播的女生，發現鏡頭有點髒，用毛衣袖子把鏡頭擦乾淨，有點不好意思。
+
+| 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
+|---|---|
+| ![首幀](examples/02_streamer/first_frame.png) | ![影片預覽](examples/02_streamer/preview.gif) |
+
+- 圖片提示詞：[image_prompt.txt](examples/02_streamer/image_prompt.txt)
+- 影片提示詞：[video_prompt.txt](examples/02_streamer/video_prompt.txt)
+- 原始影片（有聲音）：[video.mp4](examples/02_streamer/video.mp4)
+
+---
+
 ## 需要的環境
 
 | 項目 | 說明 |
@@ -109,11 +137,12 @@ bash scripts/qc.sh ./qc out1.mp4 out2.mp4
 ```
 SKILL.md                          # skill 本體：流程、提示詞固定段、驗收清單、失敗對照表
 references/live-action-template.md# 影片提示詞的完整結構和寫法
-examples/                         # 實測認可的提示詞範例
-  library_image_prompt.txt        #   圖書館女孩（圖）
-  library_tuck_3s_prompt.txt      #   撥頭髮 3 秒（影片）
-  streamer_glass_wipe_8s_prompt.txt#  直播主擦鏡頭 8 秒（影片，畫面不放大）
-  C_prompt.txt / D_prompt.txt / F_prompt.txt  # 跳舞、蹲下、和服 8.5 秒
+examples/
+  01_library_girl/                #   範例一：圖書館女孩撥頭髮
+  02_streamer/                    #   範例二：直播主用衣袖擦鏡頭
+    （每個資料夾都有 first_frame.png、image_prompt.txt、video_prompt.txt、video.mp4、preview.gif）
+  streamer_glass_wipe_8s_prompt.txt#  擦鏡頭 8 秒「擦玻璃」寫法（畫面不放大）
+  C_prompt.txt / D_prompt.txt / F_prompt.txt  # 跳舞、蹲下、和服 8.5 秒提示詞
 scripts/
   comfy.py     # 呼叫 ComfyUI API：上傳、排隊、等待完成
   zt2i.py      # Z-Image 文生圖

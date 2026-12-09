@@ -202,6 +202,6 @@ bash ~/.claude/skills/live-portrait-studio/scripts/qc.sh <scratchpad> <輸出1.m
 
 ## 範例（`examples/`）
 
-- `library_image_prompt.txt`：圖書館女孩的圖片提示詞（已改成無腮紅、無油光版）
-- `library_tuck_3s_prompt.txt`：3 秒撥頭髮影片，使用者認可的流暢度和細節程度
+- `01_library_girl/`：圖書館女孩（首幀圖、圖片提示詞、3 秒撥頭髮影片提示詞、成片）
+- `02_streamer/`：直播主用衣袖擦鏡頭（首幀圖、圖片提示詞、5 秒影片提示詞、成片）
 - `C_prompt.txt`、`D_prompt.txt`、`F_prompt.txt`：跳舞、蹲下、和服的 8.5 秒影片範例
