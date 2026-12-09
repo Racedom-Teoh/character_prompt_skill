@@ -58,7 +58,7 @@
 ## 安裝
 
 ```bash
-git clone https://github.com/<你的帳號>/live-portrait-studio.git ~/.claude/skills/live-portrait-studio
+git clone https://github.com/Racedom-Teoh/character_prompt_skill.git ~/.claude/skills/live-portrait-studio
 ```
 
 設定環境變數，可以寫進 `~/.bashrc`：
