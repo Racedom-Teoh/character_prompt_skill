@@ -22,10 +22,8 @@
 
 | 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
 |---|---|
-| ![首幀](examples/01_library_girl/first_frame.png) | ![影片預覽](examples/01_library_girl/preview.gif) |
+| ![首幀](examples/01_library_girl/first_frame.png) | [![影片預覽](examples/01_library_girl/preview.gif)](examples/01_library_girl/video.mp4) |
 
-- 圖片提示詞：[image_prompt.txt](examples/01_library_girl/image_prompt.txt)
-- 影片提示詞：[video_prompt.txt](examples/01_library_girl/video_prompt.txt)
 - 原始影片（有聲音）：[video.mp4](examples/01_library_girl/video.mp4)
 
 ### 範例二：直播主擦鏡頭（5 秒）
@@ -34,26 +32,24 @@
 
 | 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
 |---|---|
-| ![首幀](examples/02_streamer/first_frame.png) | ![影片預覽](examples/02_streamer/preview.gif) |
+| ![首幀](examples/02_streamer/first_frame.png) | [![影片預覽](examples/02_streamer/preview.gif)](examples/02_streamer/video.mp4) |
 
-- 圖片提示詞：[image_prompt.txt](examples/02_streamer/image_prompt.txt)
-- 影片提示詞：[video_prompt.txt](examples/02_streamer/video_prompt.txt)
 - 原始影片（有聲音）：[video.mp4](examples/02_streamer/video.mp4)
 
 ### 範例三～八：真人跳舞短片（6 個鏡頭）
 
 一支 38 秒的真人跳舞成片，拆成 6 個鏡頭。每個鏡頭都是用首幀圖加上影片提示詞，以 pi-H3 I2VA 單獨生成，最後剪在一起。範例裡的影片是剪進成片的那一段，已經調過色、加了顆粒，沒有聲音。
 
-這 6 段的寫法就是 `references/live-action-template.md` 的範本，其中 C～F 是最推薦參考的風格：動作分段清楚、笑容自然、身體會連動。
+提示詞放在各範例資料夾裡。C～F 是最推薦參考的風格：動作分段清楚、笑容自然、身體會連動。
 
-| # | 鏡頭 | 首幀圖 | 成片片段 | 提示詞 |
-|---|---|---|---|---|
-| 03 | A 婚宴轉圈 | ![](examples/03_dance_A_wedding_spin/first_frame.png) | ![](examples/03_dance_A_wedding_spin/preview.gif) | [video_prompt.txt](examples/03_dance_A_wedding_spin/video_prompt.txt) |
-| 04 | B 街邊踩拍 | ![](examples/04_dance_B_sidewalk_pigeon/first_frame.png) | ![](examples/04_dance_B_sidewalk_pigeon/preview.gif) | [video_prompt.txt](examples/04_dance_B_sidewalk_pigeon/video_prompt.txt) |
-| 05 | C 巷子跳跳步 | ![](examples/05_dance_C_alley_skip/first_frame.png) | ![](examples/05_dance_C_alley_skip/preview.gif) | [video_prompt.txt](examples/05_dance_C_alley_skip/video_prompt.txt) |
-| 06 | D 便利店蹲下 | ![](examples/06_dance_D_store_crouch/first_frame.png) | ![](examples/06_dance_D_store_crouch/preview.gif) | [video_prompt.txt](examples/06_dance_D_store_crouch/video_prompt.txt) |
-| 07 | E 街角開衫 | ![](examples/07_dance_E_corner_cardigan/first_frame.png) | ![](examples/07_dance_E_corner_cardigan/preview.gif) | [video_prompt.txt](examples/07_dance_E_corner_cardigan/video_prompt.txt) |
-| 08 | F 鳥居和服 | ![](examples/08_dance_F_shrine_kimono/first_frame.png) | ![](examples/08_dance_F_shrine_kimono/preview.gif) | [video_prompt.txt](examples/08_dance_F_shrine_kimono/video_prompt.txt) |
+| # | 鏡頭 | 首幀圖 | 成片片段（點開看原始影片） |
+|---|---|---|---|
+| 03 | A 婚宴轉圈 | ![](examples/03_dance_A_wedding_spin/first_frame.png) | [![](examples/03_dance_A_wedding_spin/preview.gif)](examples/03_dance_A_wedding_spin/video.mp4) |
+| 04 | B 街邊踩拍 | ![](examples/04_dance_B_sidewalk_pigeon/first_frame.png) | [![](examples/04_dance_B_sidewalk_pigeon/preview.gif)](examples/04_dance_B_sidewalk_pigeon/video.mp4) |
+| 05 | C 巷子跳跳步 | ![](examples/05_dance_C_alley_skip/first_frame.png) | [![](examples/05_dance_C_alley_skip/preview.gif)](examples/05_dance_C_alley_skip/video.mp4) |
+| 06 | D 便利店蹲下 | ![](examples/06_dance_D_store_crouch/first_frame.png) | [![](examples/06_dance_D_store_crouch/preview.gif)](examples/06_dance_D_store_crouch/video.mp4) |
+| 07 | E 街角開衫 | ![](examples/07_dance_E_corner_cardigan/first_frame.png) | [![](examples/07_dance_E_corner_cardigan/preview.gif)](examples/07_dance_E_corner_cardigan/video.mp4) |
+| 08 | F 鳥居和服 | ![](examples/08_dance_F_shrine_kimono/first_frame.png) | [![](examples/08_dance_F_shrine_kimono/preview.gif)](examples/08_dance_F_shrine_kimono/video.mp4) |
 
 ---
 
