@@ -135,3 +135,7 @@ scripts/
 | 笑容不要用力 | 不寫 laugh 或 teeth，只寫一句自然的淡淡微笑 |
 | 手伸向鏡頭時畫面不要自己放大 | 改寫成「鏡頭前有一片玻璃，她在擦玻璃」，並寫明背景大小位置不變 |
 | 動作要順 | 每段只有一個動作，寫出弧線路徑，加上 `flows into the next without pauses or jerks` |
+
+## 授權
+
+MIT License，詳見 [LICENSE](LICENSE)。
