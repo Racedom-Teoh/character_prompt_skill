@@ -20,9 +20,9 @@
 
 > 情景：圖書館裡戴眼鏡的女孩坐著看書，把靠鏡頭那一側的頭髮撥到耳後，然後繼續看書。
 
-| 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
-|---|---|
-| <img src="examples/01_library_girl/first_frame.png" width="400"> | <a href="examples/01_library_girl/video.mp4"><img src="examples/01_library_girl/preview.gif" width="400"></a> |
+<p><img src="examples/01_library_girl/first_frame.png" width="49%"> <a href="examples/01_library_girl/video.mp4"><img src="examples/01_library_girl/preview.gif" width="49%"></a></p>
+
+左：首幀圖（Z-Image 生成）　右：影片預覽（pi-H3 I2VA，點開看原始影片）
 
 - 原始影片（有聲音）：[video.mp4](examples/01_library_girl/video.mp4)
 
@@ -30,9 +30,9 @@
 
 > 情景：在自家房間直播的女生，發現鏡頭有點髒，用毛衣袖子把鏡頭擦乾淨，有點不好意思。
 
-| 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
-|---|---|
-| <img src="examples/02_streamer/first_frame.png" width="400"> | <a href="examples/02_streamer/video.mp4"><img src="examples/02_streamer/preview.gif" width="400"></a> |
+<p><img src="examples/02_streamer/first_frame.png" width="49%"> <a href="examples/02_streamer/video.mp4"><img src="examples/02_streamer/preview.gif" width="49%"></a></p>
+
+左：首幀圖（Z-Image 生成）　右：影片預覽（pi-H3 I2VA，點開看原始影片）
 
 - 原始影片（有聲音）：[video.mp4](examples/02_streamer/video.mp4)
 
@@ -42,12 +42,24 @@
 
 提示詞放在各範例資料夾裡。這 4 段是最推薦參考的風格：動作分段清楚、笑容自然、身體會連動。
 
-| # | 鏡頭 | 首幀圖 | 成片片段（點開看原始影片） |
-|---|---|---|---|
-| 03 | C 巷子跳跳步 | <img src="examples/03_dance_C_alley_skip/first_frame.png" width="400"> | <a href="examples/03_dance_C_alley_skip/video.mp4"><img src="examples/03_dance_C_alley_skip/preview.gif" width="400"></a> |
-| 04 | D 便利店蹲下 | <img src="examples/04_dance_D_store_crouch/first_frame.png" width="400"> | <a href="examples/04_dance_D_store_crouch/video.mp4"><img src="examples/04_dance_D_store_crouch/preview.gif" width="400"></a> |
-| 05 | E 街角開衫 | <img src="examples/05_dance_E_corner_cardigan/first_frame.png" width="400"> | <a href="examples/05_dance_E_corner_cardigan/video.mp4"><img src="examples/05_dance_E_corner_cardigan/preview.gif" width="400"></a> |
-| 06 | F 鳥居和服 | <img src="examples/06_dance_F_shrine_kimono/first_frame.png" width="400"> | <a href="examples/06_dance_F_shrine_kimono/video.mp4"><img src="examples/06_dance_F_shrine_kimono/preview.gif" width="400"></a> |
+每個鏡頭左邊是首幀圖，右邊是成片片段的預覽，點預覽可以看原始影片。
+
+**03 C 巷子跳跳步**
+
+<p><img src="examples/03_dance_C_alley_skip/first_frame.png" width="49%"> <a href="examples/03_dance_C_alley_skip/video.mp4"><img src="examples/03_dance_C_alley_skip/preview.gif" width="49%"></a></p>
+
+**04 D 便利店蹲下**
+
+<p><img src="examples/04_dance_D_store_crouch/first_frame.png" width="49%"> <a href="examples/04_dance_D_store_crouch/video.mp4"><img src="examples/04_dance_D_store_crouch/preview.gif" width="49%"></a></p>
+
+**05 E 街角開衫**
+
+<p><img src="examples/05_dance_E_corner_cardigan/first_frame.png" width="49%"> <a href="examples/05_dance_E_corner_cardigan/video.mp4"><img src="examples/05_dance_E_corner_cardigan/preview.gif" width="49%"></a></p>
+
+**06 F 鳥居和服**
+
+<p><img src="examples/06_dance_F_shrine_kimono/first_frame.png" width="49%"> <a href="examples/06_dance_F_shrine_kimono/video.mp4"><img src="examples/06_dance_F_shrine_kimono/preview.gif" width="49%"></a></p>
+
 
 ---
 
