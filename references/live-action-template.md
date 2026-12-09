@@ -107,7 +107,7 @@ Write 3–4 physical sounds tied to the materials in the scene, e.g. `wooden san
 
 ## 5. Full example (shot C, approved)
 
-The assembled prompt is in `examples/05_dance_C_alley_skip/video_prompt.txt`. Its per-shot slots are:
+The assembled prompt is in `examples/03_dance_C_alley_skip/video_prompt.txt`. Its per-shot slots are:
 
 - **COMP:** a medium-wide shot frames a young Japanese woman with long straight black hair and bangs in a loose white knit sweater, a white pleated mini skirt and white socks in an old Japanese back alley, keeping her face, the blue sign, the stacked cardboard boxes and the parked bicycles exactly as in the first frame
 - **ACTION:**

@@ -36,20 +36,18 @@
 
 - 原始影片（有聲音）：[video.mp4](examples/02_streamer/video.mp4)
 
-### 範例三～八：真人跳舞短片（6 個鏡頭）
+### 範例三～六：真人跳舞短片（4 個鏡頭）
 
-一支 38 秒的真人跳舞成片，拆成 6 個鏡頭。每個鏡頭都是用首幀圖加上影片提示詞，以 pi-H3 I2VA 單獨生成，最後剪在一起。範例裡的影片是剪進成片的那一段，已經調過色、加了顆粒，沒有聲音。
+從一支真人跳舞成片裡選出 4 個鏡頭。每個鏡頭都是用首幀圖加上影片提示詞，以 pi-H3 I2VA 單獨生成，最後剪在一起。範例裡的影片是剪進成片的那一段，已經調過色、加了顆粒，沒有聲音。
 
-提示詞放在各範例資料夾裡。C～F 是最推薦參考的風格：動作分段清楚、笑容自然、身體會連動。
+提示詞放在各範例資料夾裡。這 4 段是最推薦參考的風格：動作分段清楚、笑容自然、身體會連動。
 
 | # | 鏡頭 | 首幀圖 | 成片片段（點開看原始影片） |
 |---|---|---|---|
-| 03 | A 婚宴轉圈 | ![](examples/03_dance_A_wedding_spin/first_frame.png) | [![](examples/03_dance_A_wedding_spin/preview.gif)](examples/03_dance_A_wedding_spin/video.mp4) |
-| 04 | B 街邊踩拍 | ![](examples/04_dance_B_sidewalk_pigeon/first_frame.png) | [![](examples/04_dance_B_sidewalk_pigeon/preview.gif)](examples/04_dance_B_sidewalk_pigeon/video.mp4) |
-| 05 | C 巷子跳跳步 | ![](examples/05_dance_C_alley_skip/first_frame.png) | [![](examples/05_dance_C_alley_skip/preview.gif)](examples/05_dance_C_alley_skip/video.mp4) |
-| 06 | D 便利店蹲下 | ![](examples/06_dance_D_store_crouch/first_frame.png) | [![](examples/06_dance_D_store_crouch/preview.gif)](examples/06_dance_D_store_crouch/video.mp4) |
-| 07 | E 街角開衫 | ![](examples/07_dance_E_corner_cardigan/first_frame.png) | [![](examples/07_dance_E_corner_cardigan/preview.gif)](examples/07_dance_E_corner_cardigan/video.mp4) |
-| 08 | F 鳥居和服 | ![](examples/08_dance_F_shrine_kimono/first_frame.png) | [![](examples/08_dance_F_shrine_kimono/preview.gif)](examples/08_dance_F_shrine_kimono/video.mp4) |
+| 03 | C 巷子跳跳步 | ![](examples/03_dance_C_alley_skip/first_frame.png) | [![](examples/03_dance_C_alley_skip/preview.gif)](examples/03_dance_C_alley_skip/video.mp4) |
+| 04 | D 便利店蹲下 | ![](examples/04_dance_D_store_crouch/first_frame.png) | [![](examples/04_dance_D_store_crouch/preview.gif)](examples/04_dance_D_store_crouch/video.mp4) |
+| 05 | E 街角開衫 | ![](examples/05_dance_E_corner_cardigan/first_frame.png) | [![](examples/05_dance_E_corner_cardigan/preview.gif)](examples/05_dance_E_corner_cardigan/video.mp4) |
+| 06 | F 鳥居和服 | ![](examples/06_dance_F_shrine_kimono/first_frame.png) | [![](examples/06_dance_F_shrine_kimono/preview.gif)](examples/06_dance_F_shrine_kimono/video.mp4) |
 
 ---
 
@@ -152,7 +150,7 @@ references/live-action-template.md# 影片提示詞的完整結構和寫法
 examples/
   01_library_girl/                #   範例一：圖書館女孩撥頭髮
   02_streamer/                    #   範例二：直播主用衣袖擦鏡頭
-  03～08_dance_*/                 #   範例三～八：真人跳舞短片的 6 個鏡頭
+  03～06_dance_*/                 #   範例三～六：真人跳舞短片的 4 個鏡頭
     （每個資料夾都有 first_frame.png、video_prompt.txt、video.mp4、preview.gif；01、02 另有 image_prompt.txt）
   streamer_glass_wipe_8s_prompt.txt#  擦鏡頭 8 秒「擦玻璃」寫法（畫面不放大）
 scripts/

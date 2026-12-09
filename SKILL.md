@@ -204,4 +204,4 @@ bash ~/.claude/skills/live-portrait-studio/scripts/qc.sh <scratchpad> <輸出1.m
 
 - `01_library_girl/`：圖書館女孩（首幀圖、圖片提示詞、3 秒撥頭髮影片提示詞、成片）
 - `02_streamer/`：直播主用衣袖擦鏡頭（首幀圖、圖片提示詞、5 秒影片提示詞、成片）
-- `03_dance_A_wedding_spin/` ～ `08_dance_F_shrine_kimono/`：真人跳舞短片的 6 個鏡頭（首幀圖、影片提示詞、成片片段），C～F 是最推薦參考的風格
+- `03_dance_C_alley_skip/` ～ `06_dance_F_shrine_kimono/`：真人跳舞短片的 4 個鏡頭 C～F（首幀圖、影片提示詞、成片片段），最推薦參考的風格
