@@ -22,7 +22,7 @@
 
 | 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
 |---|---|
-| ![首幀](examples/01_library_girl/first_frame.png) | [![影片預覽](examples/01_library_girl/preview.gif)](examples/01_library_girl/video.mp4) |
+| <img src="examples/01_library_girl/first_frame.png" width="400"> | <a href="examples/01_library_girl/video.mp4"><img src="examples/01_library_girl/preview.gif" width="400"></a> |
 
 - 原始影片（有聲音）：[video.mp4](examples/01_library_girl/video.mp4)
 
@@ -32,7 +32,7 @@
 
 | 首幀圖（Z-Image 生成） | 影片（pi-H3 I2VA） |
 |---|---|
-| ![首幀](examples/02_streamer/first_frame.png) | [![影片預覽](examples/02_streamer/preview.gif)](examples/02_streamer/video.mp4) |
+| <img src="examples/02_streamer/first_frame.png" width="400"> | <a href="examples/02_streamer/video.mp4"><img src="examples/02_streamer/preview.gif" width="400"></a> |
 
 - 原始影片（有聲音）：[video.mp4](examples/02_streamer/video.mp4)
 
@@ -44,10 +44,10 @@
 
 | # | 鏡頭 | 首幀圖 | 成片片段（點開看原始影片） |
 |---|---|---|---|
-| 03 | C 巷子跳跳步 | ![](examples/03_dance_C_alley_skip/first_frame.png) | [![](examples/03_dance_C_alley_skip/preview.gif)](examples/03_dance_C_alley_skip/video.mp4) |
-| 04 | D 便利店蹲下 | ![](examples/04_dance_D_store_crouch/first_frame.png) | [![](examples/04_dance_D_store_crouch/preview.gif)](examples/04_dance_D_store_crouch/video.mp4) |
-| 05 | E 街角開衫 | ![](examples/05_dance_E_corner_cardigan/first_frame.png) | [![](examples/05_dance_E_corner_cardigan/preview.gif)](examples/05_dance_E_corner_cardigan/video.mp4) |
-| 06 | F 鳥居和服 | ![](examples/06_dance_F_shrine_kimono/first_frame.png) | [![](examples/06_dance_F_shrine_kimono/preview.gif)](examples/06_dance_F_shrine_kimono/video.mp4) |
+| 03 | C 巷子跳跳步 | <img src="examples/03_dance_C_alley_skip/first_frame.png" width="400"> | <a href="examples/03_dance_C_alley_skip/video.mp4"><img src="examples/03_dance_C_alley_skip/preview.gif" width="400"></a> |
+| 04 | D 便利店蹲下 | <img src="examples/04_dance_D_store_crouch/first_frame.png" width="400"> | <a href="examples/04_dance_D_store_crouch/video.mp4"><img src="examples/04_dance_D_store_crouch/preview.gif" width="400"></a> |
+| 05 | E 街角開衫 | <img src="examples/05_dance_E_corner_cardigan/first_frame.png" width="400"> | <a href="examples/05_dance_E_corner_cardigan/video.mp4"><img src="examples/05_dance_E_corner_cardigan/preview.gif" width="400"></a> |
+| 06 | F 鳥居和服 | <img src="examples/06_dance_F_shrine_kimono/first_frame.png" width="400"> | <a href="examples/06_dance_F_shrine_kimono/video.mp4"><img src="examples/06_dance_F_shrine_kimono/preview.gif" width="400"></a> |
 
 ---
 
